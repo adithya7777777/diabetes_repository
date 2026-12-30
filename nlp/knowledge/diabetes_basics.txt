@@ -1,0 +1,83 @@
+DIABETES BASICS Local knowledge document for the Diabetes Risk
+Prediction project
+
+1.  What is diabetes? Diabetes is a chronic health condition in which
+    blood glucose (blood sugar) levels become too high. This can happen
+    when the body does not produce enough insulin or cannot use insulin
+    effectively. Insulin is a hormone that helps glucose move from the
+    bloodstream into the body’s cells.
+
+2.  Main types of diabetes The main types are Type 1 diabetes, Type 2
+    diabetes, and gestational diabetes.
+
+Type 1 diabetes is an autoimmune condition in which the immune system
+attacks insulin-producing cells in the pancreas. People with Type 1
+diabetes need insulin treatment.
+
+Type 2 diabetes occurs when the body becomes resistant to insulin or
+does not produce enough insulin to maintain normal blood glucose levels.
+
+Gestational diabetes is diabetes first diagnosed during pregnancy. It
+requires appropriate monitoring and care.
+
+3.  Common symptoms Common symptoms can include frequent urination,
+    increased thirst, increased hunger, unexplained weight loss,
+    fatigue, and blurred vision. Some people with Type 2 diabetes may
+    have no noticeable symptoms.
+
+4.  Insulin and blood glucose Insulin is a hormone produced by the
+    pancreas. It helps glucose move from the blood into body cells,
+    where it can be used for energy.
+
+Blood glucose is the amount of glucose (sugar) present in the
+bloodstream. Glucose is an important source of energy for the body.
+
+5.  HbA1c HbA1c is a blood test that reflects average blood glucose
+    levels over approximately the previous two to three months. A
+    healthcare professional interprets the result along with other
+    clinical information.
+
+6.  Body Mass Index (BMI) BMI stands for Body Mass Index. It is
+    calculated by dividing a person’s weight in kilograms by the square
+    of their height in metres. BMI is a screening measure and does not
+    directly diagnose diabetes or fully describe an individual’s health.
+
+7.  Risk factors Factors associated with an increased risk of Type 2
+    diabetes can include family history, physical inactivity, excess
+    body weight, increasing age, and a history of gestational diabetes.
+    Risk varies between individuals.
+
+8.  Prevention and risk reduction Healthy eating, regular physical
+    activity, maintaining a healthy weight, avoiding tobacco, and
+    appropriate health screening can help reduce the risk of Type 2
+    diabetes. Personal advice should come from a qualified healthcare
+    professional.
+
+9.  Possible complications Over time, diabetes can increase the risk of
+    heart and blood-vessel disease, kidney disease, nerve damage, eye
+    problems, and foot complications. Good ongoing care can help reduce
+    the risk of complications.
+
+10. Diagnosis Diabetes may be diagnosed using laboratory tests such as
+    fasting plasma glucose, HbA1c, or an oral glucose tolerance test. A
+    qualified healthcare professional should interpret test results and
+    confirm a diagnosis.
+
+11. Management Diabetes management may include nutrition and activity
+    changes, glucose monitoring, regular check-ups, and medication
+    prescribed by a healthcare professional. Treatment depends on the
+    type of diabetes and the individual’s circumstances.
+
+IMPORTANT LIMITATION This document is educational information for a
+student project. It is not a medical reference for diagnosis or
+treatment. The chatbot must not diagnose a user, prescribe medication,
+or replace professional medical advice. If someone has symptoms or
+concerns about diabetes, they should contact a qualified healthcare
+professional.
+
+DATASET NOTE The project’s Pima Indians Diabetes dataset contains 768
+records and includes the features Pregnancies, Glucose, BloodPressure,
+SkinThickness, Insulin, BMI, DiabetesPedigreeFunction, Age, and Outcome.
+It is a specific historical dataset and may not represent every
+population. Dataset patterns should be described as findings within this
+dataset, not as universal medical facts.
